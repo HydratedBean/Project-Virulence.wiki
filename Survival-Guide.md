@@ -20,3 +20,6 @@ Both mobs and players can be hit or shot in the head for additional damage. Land
 
 ### Stealth and Assasinations
 Sneaking up behind mobs is now a possibility and the invisibility potion is actually useful now. Performing an assassination will deal greater amount of damage than normal attacks and grant you night vision and soul sight. Performing an assassination while invisible causes your invisibility to be removed. Mobs can perform asassination both on players and other mobs and they will be granted the same buffs. Soul sight give everything near you the glowing effect and allows you to see things through walls briefly.
+
+### Seives
+Ores no longer spawn naturally. You now need to collect gravel and use a seive to sift through it for chunks of the ore and smelt them.
