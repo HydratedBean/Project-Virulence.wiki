@@ -1,4 +1,3 @@
-## Day 1
 ### Cutting a tree
 You won't be able to punch the tree for wood. It takes significantly longer for a log to break and you will take damage if you try. Your first steps should be finding rocks on the ground and sticks from the leaves of trees. When you have two rocks, put them into the crafting menu next to each other to make a flint shard. Use this flint shard and the sticks you got to make a flint knife and start cutting grass for plant fiber. Use the plant fibers you collect to make string which you will use to make a flint hatchet. Finally, with your flint hatchet, you can now cut down a tree.
 
